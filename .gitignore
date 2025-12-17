@@ -1,0 +1,19 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+
+# Build outputs
+build/
+**/build/
+android/app/build/
+android/.gradle/
+ios/Pods/
+ios/.symlinks/
+
+# APK / AAB
+*.apk
+*.aab
+*.so
+*.bin

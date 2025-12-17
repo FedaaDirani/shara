@@ -1,0 +1,92 @@
+{
+  "project_info": {
+    "project_number": "171548678956",
+    "project_id": "shrara-b4683",
+    "storage_bucket": "shrara-b4683.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:171548678956:android:17b0609e5eee1887d2ea89",
+        "android_client_info": {
+          "package_name": "com.shrara_app.shrara_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "171548678956-g5lek8slnv96d9vv51opeqbn2oj9bu0g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaBCfs0lnY0CjxNWkmOzPB-0wRYz0CBWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "171548678956-g5lek8slnv96d9vv51opeqbn2oj9bu0g.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "171548678956-bk055f4vitj4qd1hd7vvh6709ggr378e.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.shraraapp.shraraApp",
+                "app_store_id": "6755314414"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:171548678956:android:63a2e7fc5ab2e52ad2ea89",
+        "android_client_info": {
+          "package_name": "com.shraraapp.shraraApp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "171548678956-cqeb5fvj9l9607jjcshkc28e2qiqoc9r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.shraraapp.shraraApp",
+            "certificate_hash": "97a3a899124c71847a7f045a190e839f2b420547"
+          }
+        },
+        {
+          "client_id": "171548678956-g5lek8slnv96d9vv51opeqbn2oj9bu0g.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaBCfs0lnY0CjxNWkmOzPB-0wRYz0CBWo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "171548678956-g5lek8slnv96d9vv51opeqbn2oj9bu0g.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "171548678956-bk055f4vitj4qd1hd7vvh6709ggr378e.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.shraraapp.shraraApp",
+                "app_store_id": "6755314414"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
